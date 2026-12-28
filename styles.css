@@ -1,0 +1,246 @@
+/* BootsShoes4u — design tokens
+   Colours: warm cream #F6F0E4 (page), warm paper #FDFBF4 (panels), leather tan #A9743F (details
+   and hairlines only, never body text), deep brown ink #2C1E12 (text), boot-room burgundy
+   #7A2A22 (the one accent, sparing). No gradients.
+   Type: Sentient headings, Satoshi body. Scale 1.25 from 16px: 16 / 20 / 25 / 31 / 39
+   Spacing: 8 / 16 / 24 / 32 / 48 / 64 / 96 only
+   Radius: images 4px, buttons 8px, panels 14px
+   Foundation defaults used where the brief was silent (IBM Carbon): layout breakpoint at
+   Carbon's Medium 672px; photo plates at Carbon's 3:2 aspect ratio (960x640). */
+/* GitHub Pages variant: fonts are loaded from Fontshare's own service (two link tags in
+   index.html) because the push route accepts text files only. The self-hosted variant in
+   bootsshoes4u-site/ keeps the unmodified woff2 files and the original @font-face blocks. */
+
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  background: #F6F0E4;
+  color: #2C1E12;
+  font-family: "Satoshi", "Segoe UI", sans-serif;
+  font-size: 16px;
+  line-height: 1.5;
+}
+
+h1, h2, h3, .footer-name {
+  font-family: "Sentient", Georgia, serif;
+  color: #2C1E12;
+  margin: 0;
+}
+h1 { font-size: 39px; line-height: 1.23; font-weight: 700; }
+h2 { font-size: 31px; line-height: 1.29; font-weight: 700; margin-bottom: 16px; }
+h3 { font-size: 20px; line-height: 1.4; font-weight: 500; margin-bottom: 8px; }
+p { margin: 0 0 16px; }
+a { color: #7A2A22; }
+a:focus-visible, .btn:focus-visible {
+  outline: 3px solid #7A2A22;
+  outline-offset: 3px;
+}
+img { max-width: 100%; height: auto; border-radius: 4px; display: block; }
+
+.skip-link {
+  position: absolute;
+  left: 16px;
+  top: -96px;
+  background: #7A2A22;
+  color: #FDFBF4;
+  padding: 16px;
+  border-radius: 8px;
+  z-index: 20;
+}
+.skip-link:focus { top: 16px; color: #FDFBF4; }
+
+.preview-banner {
+  background: #2C1E12;
+  color: #F6F0E4;
+  text-align: center;
+  padding: 8px 16px;
+}
+.preview-banner p { margin: 0; font-weight: 500; }
+
+main { display: block; }
+section { padding: 48px 16px; }
+.hero, .sell, .visit, .contact {
+  max-width: 70rem;
+  margin: 0 auto;
+}
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 48px;
+  padding: 8px 16px;
+  border-radius: 8px;
+  font-weight: 700;
+  font-size: 16px;
+  text-decoration: none;
+  border: 2px solid #7A2A22;
+  transition: transform 160ms ease, background-color 160ms ease, color 160ms ease;
+}
+.btn:active { transform: scale(0.97); }
+.btn-primary { background: #7A2A22; color: #FDFBF4; }
+.btn-primary:hover { background: #2C1E12; border-color: #2C1E12; }
+.btn-quiet { background: #FDFBF4; color: #2C1E12; border-color: #2C1E12; }
+.btn-quiet:hover { border-color: #7A2A22; color: #7A2A22; }
+
+/* Photo plates — swappable slots */
+.plate { margin: 0; }
+.plate img { border: 1px solid #A9743F; box-shadow: 8px 8px 0 #A9743F; }
+.plate figcaption { margin-top: 16px; font-weight: 500; }
+.plate-on-burgundy img { box-shadow: 8px 8px 0 #2C1E12; }
+.plate-on-burgundy figcaption { color: #F6F0E4; }
+
+/* Hero — split: words left, shopfront plate right */
+.hero {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 32px;
+  align-items: center;
+  padding-top: 32px;
+}
+.hero-strapline {
+  font-family: "Sentient", Georgia, serif;
+  font-style: italic;
+  font-size: 25px;
+  line-height: 1.28;
+  color: #7A2A22;
+  margin: 16px 0;
+}
+.hero-where { font-size: 20px; line-height: 1.4; }
+.hero-actions { display: flex; flex-wrap: wrap; gap: 16px; margin-top: 24px; }
+
+/* What we sell — editorial, their words in a blockquote */
+.sell { max-width: 70rem; }
+.sell-lede { font-size: 20px; line-height: 1.4; max-width: 44rem; }
+.shop-words {
+  margin: 24px 0;
+  padding: 24px;
+  background: #FDFBF4;
+  border: 2px solid #7A2A22;
+  border-radius: 14px;
+  max-width: 44rem;
+}
+.shop-words p {
+  font-family: "Sentient", Georgia, serif;
+  font-size: 20px;
+  line-height: 1.4;
+  margin: 0;
+}
+.shelf-list {
+  list-style: none;
+  margin: 24px 0 32px;
+  padding: 0;
+  max-width: 44rem;
+}
+.shelf-list li {
+  padding: 16px 0;
+  border-bottom: 1px solid #A9743F;
+  font-size: 20px;
+  line-height: 1.4;
+}
+.shelf-list li:first-child { border-top: 1px solid #A9743F; }
+.sell .plate { max-width: 44rem; }
+
+/* Featured — one wide burgundy band, the deliberate grid break */
+.featured {
+  background: #7A2A22;
+  color: #F6F0E4;
+  max-width: none;
+}
+.featured-inner {
+  max-width: 70rem;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 32px;
+  align-items: center;
+}
+.featured h2 { color: #F6F0E4; }
+.featured a { color: #F6F0E4; font-weight: 700; }
+.ticket {
+  display: inline-block;
+  background: #F6F0E4;
+  color: #2C1E12;
+  border: 2px dashed #A9743F;
+  border-radius: 4px;
+  padding: 16px 24px;
+  transform: rotate(-2deg);
+  margin: 8px 0 24px;
+}
+.ticket-label { display: block; font-weight: 500; }
+.ticket-price {
+  font-family: "Sentient", Georgia, serif;
+  font-size: 31px;
+  line-height: 1.29;
+  font-weight: 700;
+}
+
+/* Visit — two columns: hours table, address */
+.visit-grid { display: grid; grid-template-columns: 1fr; gap: 32px; }
+.hours-table { border-collapse: collapse; width: 100%; max-width: 24rem; }
+.hours-table th, .hours-table td {
+  text-align: left;
+  padding: 8px 16px 8px 0;
+  border-bottom: 1px solid #A9743F;
+  font-size: 16px;
+}
+.hours-table th { font-weight: 500; }
+address { font-style: normal; line-height: 1.5; margin-bottom: 24px; }
+
+/* Contact — one paper panel */
+.contact-panel {
+  background: #FDFBF4;
+  border: 1px solid #A9743F;
+  border-radius: 14px;
+  box-shadow: 8px 8px 0 #7A2A22;
+  padding: 32px 24px;
+}
+.contact-list { list-style: none; margin: 0 0 24px; padding: 0; }
+.contact-list li {
+  padding: 8px 0;
+  border-bottom: 1px solid #A9743F;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 16px;
+  align-items: baseline;
+}
+.contact-list a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 48px;
+  font-weight: 700;
+  overflow-wrap: anywhere;
+}
+.contact-label { font-weight: 500; min-width: 96px; }
+
+/* Footer — deep brown band */
+.site-footer {
+  background: #2C1E12;
+  color: #F6F0E4;
+  padding: 48px 16px;
+}
+.site-footer p { max-width: 70rem; margin-left: auto; margin-right: auto; }
+.footer-name { color: #F6F0E4; font-size: 25px; line-height: 1.28; font-weight: 700; margin-bottom: 16px; }
+.footer-demo { font-weight: 700; }
+
+/* Entrance — hero text and featured band only */
+.reveal { opacity: 0; transform: translateY(8px) scale(0.99); }
+.reveal.is-in { opacity: 1; transform: none; transition: opacity 240ms ease, transform 240ms ease; }
+
+/* Carbon Medium breakpoint (672px = 42rem): foundation default where the brief was silent */
+@media (min-width: 42rem) {
+  section { padding: 64px 24px; }
+  .hero { grid-template-columns: 1fr 1fr; }
+  .featured-inner { grid-template-columns: 1fr 1fr; }
+  .visit-grid { grid-template-columns: 1fr 1fr; }
+  .contact-panel { padding: 48px; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .reveal { opacity: 1; transform: none; }
+  .reveal.is-in { transition: none; }
+  .btn { transition: none; }
+  .ticket { transform: none; }
+}

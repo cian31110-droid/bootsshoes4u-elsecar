@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 640" role="img" aria-labelledby="t d"><title id="t">Photo slot: boot display</title><desc id="d">Placeholder plate for a photograph of a boot display inside the shop. Abstract boot silhouettes on a shelf only.</desc>
+<rect width="960" height="640" fill="#FDFBF4"/>
+<rect x="24" y="24" width="912" height="592" fill="none" stroke="#A9743F" stroke-width="2"/>
+<g fill="none" stroke-width="6">
+<path d="M215 210v120c0 22 10 34 30 44l60 30c14 7 20 16 20 30v14H215z" stroke="#2C1E12"/>
+<path d="M445 190v140c0 22 10 34 30 44l60 30c14 7 20 16 20 30v14H445z" stroke="#7A2A22"/>
+<path d="M675 210v120c0 22 10 34 30 44l60 30c14 7 20 16 20 30v14H675z" stroke="#2C1E12"/>
+</g>
+<path d="M150 452h660" stroke="#A9743F" stroke-width="8"/>
+<path d="M150 470h660" stroke="#2C1E12" stroke-width="3"/>
+<text x="480" y="566" text-anchor="middle" font-family="Georgia, serif" font-size="28" letter-spacing="4" fill="#2C1E12">PHOTO SLOT — BOOT DISPLAY</text>
+</svg>

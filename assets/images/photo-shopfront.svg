@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 640" role="img" aria-labelledby="t d"><title id="t">Photo slot: the shopfront</title><desc id="d">Placeholder plate for a photograph of the BootsShoes4u shopfront at Elsecar Heritage Centre. Abstract shopfront outline only.</desc>
+<rect width="960" height="640" fill="#FDFBF4"/>
+<rect x="24" y="24" width="912" height="592" fill="none" stroke="#A9743F" stroke-width="2"/>
+<g fill="none" stroke="#2C1E12" stroke-width="6">
+<path d="M180 220h600M180 220v300M780 220v300M180 520h600"/>
+<path d="M150 220l30-70h600l30 70"/>
+<path d="M230 280h280v180H230zM570 280h160v240H570z"/>
+</g>
+<path d="M180 185h600" stroke="#7A2A22" stroke-width="10"/>
+<path d="M255 340h230M255 385h230" stroke="#A9743F" stroke-width="3"/>
+<text x="480" y="580" text-anchor="middle" font-family="Georgia, serif" font-size="28" letter-spacing="4" fill="#2C1E12">PHOTO SLOT — THE SHOPFRONT</text>
+</svg>
